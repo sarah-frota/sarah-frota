@@ -13,9 +13,7 @@
 
 </div>
 
-### Featured project
-
-A personal project exploring tarot, its symbols and meanings.
+### Projects
 
 [![Explore Tarot Notes](https://img.shields.io/badge/☾_Explore_Tarot_Notes-6fb3b8?style=for-the-badge)](https://tarot.sarahfrota.dev/)
 
