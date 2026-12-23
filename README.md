@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6fb3b8&height=8" width="100%" alt="" />
-
 # Hi! I'm Sarah Frota.
 
 **Self-taught web developer.** I build clean, fast websites that turn ideas into reality.
@@ -17,7 +15,13 @@
 
 ### Featured project
 
-**[☾ Tarot Notes](https://tarot.sarahfrota.dev/)**: a personal project exploring tarot, its symbols and meanings.
+A personal project exploring tarot, its symbols and meanings.
+
+[![Explore Tarot Notes](https://img.shields.io/badge/☾_Explore_Tarot_Notes-6fb3b8?style=for-the-badge)](https://tarot.sarahfrota.dev/)
+
+### Tech stack
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github" height="44" alt="HTML, CSS, JavaScript, Git and GitHub" />
 
 ### What I care about
 
